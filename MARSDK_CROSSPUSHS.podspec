@@ -2,7 +2,7 @@
 Pod::Spec.new do |s|
 
   s.name             = 'MARSDK_CROSSPUSHS'
-  s.version          = '5.2.1'
+  s.version          = '5.2.2'
   s.summary          = '交叉推广插件'
   s.description  = <<-DESC
 火星人打包工具sdk 
