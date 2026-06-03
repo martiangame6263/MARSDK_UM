@@ -74,14 +74,15 @@ NS_ASSUME_NONNULL_BEGIN
 // 创建订阅订单
 + (void)createSubOrder:(EPPayData *)payData FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
 
-+ (void)validateOrder:(NSString *)productID
+//StoreKit 后台确认订单状态
++ (void)appStoreKitCheckPay:(NSString *)productID
                   orderID:(NSString *)orderID
        transactionReceipt:(NSString *)transactionReceipt
     transactionIdentifier:(NSString *)transactionIdentifier
               FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
 
-// appStoreKit2CheckPay
-+ (void)appStoreKit2CheckPay:(NSString *)productID
+//StoreKit2 后台确认订单状态
++ (void)appStoreKit2CheckPay:(NSString *)environment
                      orderID:(NSString *)orderID
                transactionId:(NSString *)transactionId
                  FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
@@ -89,7 +90,10 @@ NS_ASSUME_NONNULL_BEGIN
 /// 去第三方平台查询订单状态
 /// @param orderID 订单id
 /// @param block 返回数据blcok
-+ (void)validateOrder:(NSString *)orderID FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
++ (void)queryOrder:(NSString *)orderID FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
+
++ (void)querySubOrder:(NSString *)orderID FinishBlock:(void (^)(NSDictionary *returnDic, NSError *error))block;
+
 
 + (void)submitGameData:(EPGameExtraData *)gameUserModel
                    uid:(NSString *)uid

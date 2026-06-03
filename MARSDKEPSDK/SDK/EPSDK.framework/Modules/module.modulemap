@@ -7,5 +7,4 @@ framework module EPSDK {
 
 module EPSDK.Swift {
   header "EPSDK-Swift.h"
-  requires objc
 }

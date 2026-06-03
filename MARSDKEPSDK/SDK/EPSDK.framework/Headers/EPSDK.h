@@ -18,3 +18,5 @@ FOUNDATION_EXPORT const unsigned char EPSDKVersionString[];
 #import <EPSDK/EPPayData.h>
 #import <EPSDK/EPPlatform.h>
 #import <EPSDK/EP_NetWorking.h>
+#import <EPSDK/EP_Tool.h>
+//#import <EPSDK/EP_PayModel.h>
