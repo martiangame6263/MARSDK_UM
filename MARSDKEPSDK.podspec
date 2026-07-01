@@ -2,7 +2,7 @@
 Pod::Spec.new do |s|
 
   s.name             = 'MARSDKEPSDK'
-  s.version          = '5.6.4'
+  s.version          = '5.6.4.1'
   s.summary          = 'EPSDK渠道'
   s.description  = <<-DESC
 火星人打包工具sdk 
