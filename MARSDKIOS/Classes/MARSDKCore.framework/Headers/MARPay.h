@@ -48,6 +48,9 @@
 - (void)closeIAP;
 - (void)finishTransactionId:(NSString *)transactionId;
 
+-(BOOL)isNonConsumable:(NSString*) productId;//非消耗商品，判断是否已购买
+
+-(void)restorePurchases:(NSString*) productId;//非消耗商品，恢复购买
 @end
 
 __attribute__((deprecated))

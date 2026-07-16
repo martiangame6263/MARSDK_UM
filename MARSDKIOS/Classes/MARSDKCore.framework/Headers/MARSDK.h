@@ -109,17 +109,15 @@ typedef void (^SubscriptionResultHandler)(NSArray<NSString *> *products);
 
 #pragma mark-- 支付充值接口 --
 - (void)pay:(MARProductInfo *)profuctInfo;
+
 - (void)finishTransaction:(NSString *)transactionIdentifier;
-
-// 复制评论内容
-- (void)copyCommentContent;
-// 获取复制评论内容
-- (NSString *)getAndCopyCommentContent;
-// 获取自定义开关
-- (BOOL)getCustomSwitch;
-
 // 道具到账
 - (void)propComplete:(NSString *)orderId responseHandler:(MARRequestCallback)handler;
+
+-(BOOL)isNonConsumable:(NSString*) productId;//非消耗商品，判断是否已购买
+
+-(void)restorePurchases:(NSString*) productId;//非消耗商品，恢复购买
+
 
 // 上报自定义事件
 - (void)reportCustomEvents:(NSString *)eventsName eventsContent:(NSDictionary *)eventsContent;
@@ -162,6 +160,14 @@ typedef void (^SubscriptionResultHandler)(NSArray<NSString *> *products);
 
 // 打开Xcode日志 调试可以打开日志，调试完毕后记得删除此方法
 - (void)openXcodeLog;
+// 复制评论内容
+- (void)copyCommentContent;
+// 获取复制评论内容
+- (NSString *)getAndCopyCommentContent;
+// 获取自定义开关
+- (BOOL)getCustomSwitch;
+
+
 
 // -------------------交叉互推 ----------------------
 // 交叉互推方法 type 1到5 具体运营会给到
