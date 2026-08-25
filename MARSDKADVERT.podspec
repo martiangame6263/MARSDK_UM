@@ -2,7 +2,7 @@
 Pod::Spec.new do |s|
 
   s.name             = 'MARSDKADVERT'
-  s.version          = '5.2.0'
+  s.version          = '5.3.0'
   s.summary          = '广告渠道'
   s.description  = <<-DESC
 火星人打包工具sdk 
