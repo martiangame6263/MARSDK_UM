@@ -1,0 +1,6 @@
+framework module YFCore {
+  umbrella header "YFCore.h"
+  export *
+
+  module * { export * }
+}

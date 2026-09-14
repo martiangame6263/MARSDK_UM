@@ -1,0 +1,6 @@
+framework module YFData {
+  umbrella header "YFData.h"
+  export *
+
+  module * { export * }
+}

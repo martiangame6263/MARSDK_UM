@@ -1,0 +1,6 @@
+framework module YFUtils {
+  umbrella header "YFUtils.h"
+  export *
+
+  module * { export * }
+}
